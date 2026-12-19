@@ -1,0 +1,22 @@
+[
+  {
+    "fecha": "2026-11-20T10:27:20",
+    "tipo": "clima",
+    "usuario": "byronulloa",
+    "datos": {
+      "ciudad": "Concepción",
+      "pais": "Chile",
+      "temperatura_c": 16.5,
+      "humedad_pct": 71.0,
+      "viento_kmh": 10.7,
+      "codigo_clima": 1,
+      "estado": "Mayormente despejado",
+      "evaluacion": "APTO",
+      "motivos": [
+        "condiciones favorables para trabajo en terreno"
+      ],
+      "fuente": "API",
+      "fecha_consulta": "2026-11-20T10:27:20"
+    }
+  }
+]

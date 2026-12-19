@@ -1,0 +1,8 @@
+{
+  "byronulloa": {
+    "hash": "pbkdf2_sha256$600000$b2afceefa01521e5e78b6ec57d277ff3$577620e04bb5e063f786e8ede2d8ff83d19859df1d5ab75a39ed9a1a337a7255",
+    "rol": "admin",
+    "intentos_fallidos": 0,
+    "bloqueado_hasta": 0
+  }
+}
